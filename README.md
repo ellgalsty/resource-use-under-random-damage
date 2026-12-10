@@ -1,6 +1,6 @@
 # Resource Use Under Random Damage
 
-Math Modeling Applications final project. The simulation examines how random damage affects a shared resource, the share of users choosing low extraction, and the frequency and duration of shortages.
+Math Modeling Applications Project. The simulation examines how random damage affects a shared resource, the share of users choosing low extraction, and the frequency and duration of shortages.
 
 [Read the report](Report.pdf).
 
