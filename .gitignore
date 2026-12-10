@@ -1,0 +1,7 @@
+.DS_Store
+.idea/
+*.iml
+*.class
+__pycache__/
+FinalProjectMMA/strategy_shares.png
+FinalProjectMMA/threshold_crossings.png
